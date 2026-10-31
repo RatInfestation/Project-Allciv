@@ -23,6 +23,7 @@
 		"cityHealth": 30,
 		"requiredBuilding": "Barracks",
 		"uniques": ["New [Military] units start with [15] XP [in this city]","[+10]% Production when constructing [Gunpowder] units [in this city]","Destroyed when the city is captured"],
+		"civilopediaText": [{ "text": "Casemate's are a common type of defense found in Europe and the Middle east. Originally Casemate was a term for a type of wall that was designed to withstand damage from battering rams, usually be having an inner and outer wall separated by a gap containing multiple chambers. In a more modern sense, Casemate's are used to house large artillery pieces. They were an iconic feature on many defensive lines, such as the French Maginot line and the German Atlantic Wall. In Luxembourg, some of the most famous casemates are foung in the ruins of the Bock, a large castle built to defend Luxembourg from many larger European powers. The ruins of the Bock and its casemates are now a popular tourist destination." }],
 		"requiredTech": "Steel"
 	},
 	{
@@ -35,6 +36,7 @@
 		"culture": 1,
 		"requiredBuilding": "Shrine",
 		"hurryCostModifier": 25,
+		"civilopediaText": [{ "text": "Haus Tambaran is a place of ancestor worship in Papua New Guinea. The style of which these buildings are built in is iconic, with a beautifully decorated entrance and a sweeping roof. The parliament building of Papua New Guinea is designed in this exact style, sometimes even called *the* Haus Tambaran. As Christianity rises in the country, however, the use and construction of these houses of worship have declined, nowadays only having a cultural, not a religious, influence on Papua New Guinea." }],
 		"requiredTech": "Philosophy"
 	},
 	{
@@ -46,6 +48,7 @@
 	    "hurryCostModifier": 25,
 	    "percentStatBonus": {"gold": 25},
 	    "uniques": ["[+1 Gold, +1 Culture] from [Luxury resource] tiles [in this city]"],
+		"civilopediaText": [{ "text": "Afghan rugs have been a luxury for centuries, with many people all through history having sought out them. Because of this, rug making has been rooted deeply in Afghan culture, and it has given many lots of wealth. This was, of course, heightend due to the Silk Road, which allowed traders all over Europe and Asia cess tot these rugs. Even in the modern day, Afghan rugs are considered to have incredibly high value due to their quality and designs. The large markets that sell these rugs in Mazar-e-Sharif and Kabul have existed for years, and have appeared in other cities, such as Peshawar and Islamabad in Pakistan too." }],
 	    "requiredTech": "Currency"
 	  },
 		//Cyprus
@@ -54,6 +57,7 @@
 		"uniqueTo": "Cyprus",
 		"cost": 100,
 		"uniques": ["Provides [4] [Olive Oil]","Unsellable","Destroyed when the city is captured","Unbuildable"],
+		"civilopediaText": [{ "text": "mmm..... olives" }],
 		},
 		{
 			"name": "Fortifications of Famagusta",
@@ -64,7 +68,8 @@
 			"culture": 1,
 			"hurryCostModifier": 25,
 			"requiredTech": "Masonry",
-			"uniques": ["[+1 Culture, +1 Gold] <after discovering [Flight]>"]
+			"uniques": ["[+1 Culture, +1 Gold] <after discovering [Flight]>"],
+			"civilopediaText": [{ "text": "The walls that surround the city of Famagusta are impressive in their might and their beauty. Initially build by native Cypriots, they were greatly expanded on by the Venetians, who used Famagusta as a military base. Due to these fortifications, Famagusta was the last stronghold the Venetians had when the Ottomans invaded in 1570. The city stood for a year before falling. Now, most of the walls are in good condition, with only some areas needing repair." }],
 		},
 		//Nauru
 		{
@@ -81,6 +86,7 @@
 			"requiredBuilding": "Workshop",
 			"maintenance": 2,
 			"hurryCostModifier": 0,
+			"civilopediaText": [{ "text": "The island of Nauru is rich in phosphate. In fact, phosphate found here is considered some of the purest in the world. This resulted in the British, Australian and Nauru governments wanting to exploit this source. What resulted was immense investment and wealth for Nauru, as the small Pacific island became one of the worlds largest phosphate exporters. The people of Nauru suddenly became some of the riches people in the world, however, this took a massive toll on the island. Strip minning has left the island devastated, with the majority of the island becoming unfit for life as the earth was hollowed out. Most of the island was covered in Large linestone pillars and sharp corals. So when the phosphate started to run out near the turn of the century, Nauru's economy collapsed." }],
 			"requiredTech": "Industrialization"
 		},
 		//New Zealand
@@ -94,6 +100,7 @@
 			"uniques": ["[40]% Food is carried over after population increases [in this city]",
 			"[+1 Gold] from every [Pasture]",
 			"[+1 Production, +1 Gold] from every [Sheep] <in [Pasture] tiles>"],
+			"civilopediaText": [{ "text": "A station, or a run, is a large farm dedicated to raising livestock. In New Zealand, this is mostly sheep, due to the country's hilly landscape being suited for raising them. Other countries have similar types of farm, such as the Australian station and the American ranch. Stations are ingrained into New Zealand's culture, with many songs, books and movies being made about them. " }],
 			"requiredTech": "Engineering"
 		},
 		//Hong Kong
@@ -106,7 +113,7 @@
 			"hurryCostModifier": 25,
 			"uniques": ["[+1 Production] from [Water resource] tiles [in this city]",
 			 "[+1 Culture] from [Coast] tiles [in this city]",
-			  "[+1 Culture, +1 Gold] from [Lake] tiles [in this city]",
+			  "[+1 Culture, +1 Gold] from [Lakes] tiles [in this city]",
 				"Connects trade routes over water","Must be next to [Water]"],
 			"requiredTech": "Compass"
 		},
@@ -120,7 +127,8 @@
 			"cost": 30,
 			"hurryCostModifier": 40,
 			"maintenance": 0,
-			"uniques": ["Destroyed when the city is captured"]
+			"uniques": ["Destroyed when the city is captured"],
+			"civilopediaText": [{ "text": "Inukshuks, also known as Inuksuks, are large humanoid megaliths, built by the natives of Canada. They serve a variety of uses, mostly related to navigation, since their large stature can easily mark a hunting ground or a food cache from a distance. The place with the most Inukshuks is on Baffin Island, where over 100 are located on just a small peninsula alone. Inukshuks serve as a national icon of the Canadian people, an example being their presence on the 2010 Vancouver Winter Olympics Icon." }]
 		},
 		//The Sámi
 		{
@@ -133,6 +141,7 @@
 			"uniques": ["[+1 Culture] from [Camp] tiles [in this city] <within [1] tiles of a [City center]>"],
 			"cost": 75,
 			"hurryCostModifier": 25,
+			"civilopediaText": [{ "text": "Lavvu are small temporary shelters, similar in shape to the North American Tipi. Their ease to construct, ability to have a fire in it, and resistance to the wind makes them ideal for living in cold environments. They are frequently mistaken for other similar structures, such as the Tipi. The Lavvu are arguably the main symbol of the Sami, since they provided housing for the Sami as Germany destroyed houses and infrastructure during its invasion of the Soviets, and they were a symbol of protest against the Norwegian government during the Alta controversy." }],
 			"requiredTech": "Animal Husbandry"
 		},
 		//Iceland
@@ -159,7 +168,8 @@
 			"maintenance": 4,
 			"hurryCostModifier": 0,
 			"requiredTech": "Archaeology",
-			"uniques": ["Destroyed when the city is captured","[+2 Science] from [Jungle] tiles [in this city]"]
+			"uniques": ["Destroyed when the city is captured","[+2 Science] from [Jungle] tiles [in this city]"],
+			"civilopediaText": [{ "text": "Many species of animals are endemic (as in they only exist in one area) to Christmas Island due to its distance from other areas of land. Birds are plentiful on the island, with many seabirds making nests on the island. The Abbots booby only known nesting are is located on Christmas Island, and many other species of bird are only found here. Ecotourism is an important source of income on the island, due to tourists wanting to catch a glimpse of these rare birds. The locals of the island are also supportive of the tourism industry of the island, as they vastly prefer it to the more destructive and contravertial phosphate mining operations on the island." }]
 		},
 		//Norway
 		{
@@ -173,6 +183,7 @@
 			"hurryCostModifier": 25,
 			"requiredTech": "Philosophy",
 			"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured", "[+10]% Production when constructing [{Military} {Water}] units [in this city]", "[+15]% Great Person generation [in this city]"]
+			"civilopediaText": [{ "text": "Churches come in a variety of different designs all over the world, due to the syncretic nature of Christianity. In the Nordic countries, Stave churches were built. They were made of mostly wood, in contrast to the usual stone, and have a extremely distinct silhouette. It is believed that Stave churches were originally based on earlier palisade structures, with their wooden construction being similar. Now, Stave churches are only found in Norway, with the only exceptions being an odd case of one churche being moved to Poland. Most stave churches have been replaced, whether due to newer churches replacing them or being left tin ruin due to disrepair. In recent years, Stave churches have been unfortunately subject to many fires, mostly due to arson." }]
 		},
 		//Caral-Supe
 		{
@@ -192,6 +203,7 @@
 			"[+1 Faith] per [4] population [in this city]",
 			"[-1 Production] [in all coastal cities] <in [in this city] cities>",
 			"[+1 Production] [in this city]",],
+			"civilopediaText": [{ "text": "Carpal-Supe is one of the world oldest known civilisations, so its architecture is comparably to ancient Sumerian or Egyptian buildings. One of the most iconic peices af architecture present in the ruins of the Caralans are the plazas locates outside the large mounds of their cities. It is theorised that these cities held significant religious importance, giving a reason for their monumentous size. it is also possible that Caral_Supe was once the worlds most densely populated regions in antiquity, meaning they had to accomodate for, any people too." }],
 			"requiredTech": "Construction"
 		},
 		//Nazca
@@ -202,6 +214,7 @@
 			"maintenance": 0,
 			"hurryCostModifier": 0,
 			"uniques": ["[40]% Food is carried over after population increases [in this city]", "[+1 Food] from [{non-fresh water} {Farm}] tiles [in this city]"],
+			"civilopediaText": [{ "text": "Life in the desert has many difficulties, one being the lack of water. Tha Nazca's solution to this issue was the Puquios, a large underground aqueduct system. It shares many similarities with the Iranian Qanat, ot the Arab Falaj. Puquios allow for the easy transport of water across long distances without the need for constructing large pieces of infrastructure. A few of these systems are still inuse to this day, however industrial irrigation techniques and newer well systems have obsoleted the need for them in some areas, causing many Puquios in threat of neglect and disrepair." }],
 			"requiredTech": "Engineering"
 		},
 		//Marajoara
@@ -227,6 +240,7 @@
 			"happiness": 3,
 			"uniques": ["[+1 Culture] from every [Barracks] <in this city>", "[+1 Culture] from every [Armory] <in this city>", "[+2 Culture] from every [Military Academy] <in this city>"],
 			"hurryCostModifier": 25,
+			"civilopediaText": [{ "text": "Ballgames are a crucial part of Mesoamarican culture and religion for most of its history. One game goes by many names by the natives of the region, ollamaliztli, pokolpok, tlachtli, pitz, but the Spanish called it Juego de Pelota. Usually, the aim of the game is between two teams trying to keep a small rubber ball inside the play field. They can only use their elbows and knees to hit the ball, and the team that is responsible of dropping the ball loses. The court has a very distinct shape, with tall slanted walls, and a peculiar I-shaped playing field, both to help the ball to bounce around and keep the players of their toes. Scoring hoops were added on newer courts. This ballgame is so ingrained in Mesoamarican culture, that in some versions of the Mesoamerican creation story, this ballgame is a crucial element to the story. The meaning of the ballgame is not fully understood, but it is believed to have significant religious connotations, as there are reports of it being used to pit prisoners of war together, and the losers are then ritually sacrificed. In the modern day, a modernised, secular version of the game is still played, called ulama."}],
 			"requiredTech": "Horseback Riding"
 		},
 		//The Zenu
@@ -238,6 +252,7 @@
 			"maintenance": 1,
 			"production": 1,
 			"uniques": ["[+1 Science] per [2] population [in this city]", "[+1 Gold] <after discovering [Bronze Working]>", "Must be next to [Fresh water]", "[+5]% [Gold] [in this city]"],
+			"civilopediaText": [{ "text": "On the many beautiful gold and ceramic artifacts left by the Zenu, textiles with intricate patterns and designs are shown. Along side needles and spindles made of bone, this shows us the beauty of Zenu textile-making. No historical pieces of woven cloth survives to this day, but the modern Zenu still carry on the practice, weaving and sewing many cloths in their distinct style."}],
 			"requiredTech": "Writing"
 		},
 		//The Hisatsinom
@@ -251,7 +266,8 @@
 			"maintenance": 2,
 			"hurryCostModifier": 25,
 			"requiredTech": "Masonry",
-			"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"]
+			"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"],
+			"civilopediaText": [{ "text": "Kivas were large round structures found in the pueblos of the Hitsatsinom. They are usually made of stone with a wooden roof, with a hole in the centre of the roof where a ladder lay, acting as the entrance. Around the sides of the Kiva, small indents containing small pictures lie. We don't know exactly what the purpose of these images are, but it is likely that it was a way to give offering so the dead. The Kiva itself was usually used for religious and political reasons, being a social gathering point tor the locals. No Kivas are in use to this day, and most of them are under either archeological supervision or under the control of the Ancestral Puebloans." }]
 		},
 		//Chile
 		{
@@ -333,6 +349,7 @@
 			"production": 1,
 			"hurryCostModifier": 25,
 			"uniques": ["Must be on [Coastal]"],
+			"civilopediaText": [{"text": "Nakamal are traditional meeting grounds forud in Vanuatu. They have quite a few iconic feaatures, such as having large slanted roofs that almost touch the ground and an open entrance with no doors. The exact usage of the Nakamal varies on where you are on the island of Vanuatu, but usually it is an open place of rest, mostly used for unmarried men and visitors. Recently, Nakamal have started to act more similarly as a bar or pub, selling Kava drinks. In Port Vila, the capital of Vanuatu, the assembly building of the islands chiefs is designed to mimic the same structure of a traditional Nakamal." }],
 			"requiredTech": "The Wheel"
 		},
 		//Solomon Islands
@@ -363,6 +380,7 @@
 			"hurryCostModifier": 25,
 			"uniques": ["[+1 Production] from [Water resource] tiles [in this city]",
 				"Connects trade routes over water","Must be next to [Coast]"],
+			"civilopediaText": [{ "text": "Fale Tele (or 'big house' in Samoan) is a large roung gathering spot for local communities. Many local gatherings such as funerals, festivals and meetings are usually centred around the Fale Tele. It is built exclusively out of wood andd other natural materials, with no metal and seldom stone found in the structure, like most traditional Samoan architecture. Fale Tele are known for their open interiors, also a common characteristics in Samoan architecture, with a high roof and open entrances. Modern variations of the Fale Tele exist, but they are more inspired by European building techniques, such as being rectangular instead of being round, but their role remains the same." }],
 			"requiredTech": "Theology"
 		},
 		//Fiji
@@ -389,7 +407,8 @@
 			"maintenance": 2,
 			"hurryCostModifier": 25,
 			"requiredTech": "Philosophy",
-			"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured", "[-15]% Culture cost of natural border growth [in this city]", "[+15]% Great Person generation [in this city]"]
+			"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured", "[-15]% Culture cost of natural border growth [in this city]", "[+15]% Great Person generation [in this city]"],
+			"civilopediaText": [{ "text": "Vatadages are large buildings usually built around stupas in order to protect them, as well as providing shelter to worshipers and to hide holy relics. These round stuctures are a prime example of Sri Lanka art and design, as very little outside infuence has affected these structures. Only 10 Vatadages remain to this day, but effort are being made to protect and preserve them." }]
 		},
 		//Malaysia
 		{
@@ -400,7 +419,8 @@
 			"maintenance": 2,
 			"hurryCostModifier": 25,
 			"uniques": ["[+1 Production, +1 Gold] from [Water resource] tiles [in this city]", "[+1 Culture] from each Trade Route",
-				"Connects trade routes over water","Must be next to [Coast]"],
+				"Connects trade routes over water","Must be next to [Coast]"]
+			"civilopediaText": [{ "text": "Control of the seas is important for the nations of South East Asia, due to its large economic potential, and for Malaysia, it is crucial. The Straits of Mallacca have been a choke point in maritime trade throughout history, with merchant vessels being bottlenecked into the channel. This has allowed for many kingdoms, sultanates and empires to seek control of the region. So, in order to control the seas around their nation, many ports, called Dermaga in Malay, were built. This has allowed Malaysia to profit off of the trade that passes though the region, similar to how Egypt and Panama use the Suez and Panama canals." }],
 			"requiredTech": "Compass"
 		},
 		//Singapore
@@ -410,8 +430,9 @@
 			"uniqueTo": "Singapore",
 			"happiness": 4,
 			"requiredBuilding": "Theatre",
-			"uniques": ["[+2 Gold] per [1] population [in this city]", "[-33]% Food consumption by specialists [in this city]", "[Gold] cost of purchasing [Military] units [-33]% <in [in this city] cities>"],
+			"uniques": ["[+2 Gold] per [1] population [in this city]", "[-33]% Food consumption by [Specialists] [in this city]", "[Gold] cost of purchasing [Military] units [-33]% <in [in this city] cities>"],
 			"maintenance": 6,
+			"civilopediaText": [{ "text": "The Housing and Development Board (or HDB for short) is an organisation that is resonsible for building and refurbishing houses and flats in Singapore. Initially they were created in response to Singapore's growing need for a more organised central board of planning, since Singapore needs to make as much use of the land it has. Modern flats and scyscrapers are constantly being built and redeveloped, allowing for Singapore to have some of the most luxurious (and expensive) housing in the world. " }],
 			"requiredTech": "Refrigeration"
 		},
 		//Dominica
@@ -426,8 +447,10 @@
 			"requiredBuilding": "Harbor",
 			"uniques": ["[+1 Production, +1 Gold] from [Water resource] tiles [in this city]",
 				"Must be next to [Coast]", "[+15]% Production when constructing [Water] units [in this city]"],
+			"civilopediaText": [{ "text": "In the warm seas of the Carribbean, all sorts of flora and fauna thrive. Dominica is a prime exaple of this, with multiple rare and endemic species, and it uses its rich ecosystems to enhance its tourism industry. ecotourism is an important part of Dominca's economy, so like many Carribbean islands. Many cruises (and therefore rich tourists) arrive to the island and gawk at the animals and landscapes of the region, providing a more reliable source of income to the small island."}],
 			"requiredTech": "Navigation"
 		},
+	//Tonga
 		{
 			"name": "Mala'e",
 			"replaces": "Granary",
@@ -441,8 +464,10 @@
 				"[+1 Food] from [Wheat] tiles [in this city]",
 				"[+1 Food] from [Ocean] tiles [in this city]",
 				"[+1 Food] from [Fishing Boats] tiles [in this city]"],
+			"civilopediaText": [{ "text": "The Mala'e are burial grounds found in Tonga. The most important Mala'e is the Mala'ekula ('Red Squared in Tongan) where the Royal Family, alongside any relatives, are buried. " }],
 			"requiredTech": "Pottery"
 		},
+	//Cameroon
 		{
 			"name": "CRTV Network",
 			"replaces": "Broadcast Tower",
@@ -467,6 +492,7 @@
 				"[+1 Food] from [Coast] tiles [in this city]", "[+1 Food] from [Fish] tiles [in this city]",
 				"[+1 Gold] from [Ocean] tiles [in this city]",
 					"[+1 Gold] from [Coast] tiles [in this city]"],
+			"civilopediaText": [{ "text": "The Colossus of Rhodes needs no introduction. one of the Seven Ancient Wonders of the World, an engineering marvel, and of course a wonder in this game! Helios was the patron God of Rhodes, so when the Island was freed by the Egyptians from a siege, the people of Rhodes decided to create a statue of their patron God. After an earthquake, however, the statue fell. The people of Rhodes did not rebuild it, as the Oracle (another wonder in this game) advised them not to. In the end, the parts of the Colossus were slowly dismantled and sold off, that by the time of the Umayyad conquest of Rhodes, no trace of the statue remained." }],
 			"requiredTech": "Optics"
 		},
 		//The Kievan Rus
@@ -491,7 +517,8 @@
 			"cost": 150,
 			"culture": 1,
 			"isNationalWonder": true,
-			"uniques": ["Can only be built <in [in capital] cities>", "[+1 Gold] [in all cities]", "[+25]% Great Person generation [in this city]", "[-25]% Culture cost of natural border growth [in capital]", "All newly-trained [Mounted] units [in capital] receive the [Volley] promotion", "All newly-trained [Armour] units [in capital] receive the [Volley] promotion"],
+			"uniques": ["Can only be built <in [in capital] cities>", "[+1 Gold] [in all cities]", "[+25]% Great Person generation [in this city]", "[-25]% Culture cost of natural border growth [in capital]", "All newly-trained [Mounted] units [in capital] receive the [Volley] promotion", "All newly-trained [Armor] units [in capital] receive the [Volley] promotion"],
+			"civilopediaText": [{ "text": "Mukden Palace is a large palace complex, first built during the Jin dynasty, and was used through into the early Qing dynasty. It design is mostly based upon the Forbidden City in Beijing, but had some moreManchu influence, due to its proximity to Manchria and expansions made by the Manchu Qing emperors. The palace started to fall out of use during the Qing dynasty as Beijing becoming the residence of the Emperor. It now serves as a museum, like most former palaces in China" }],
 			"requiredTech": "Drama and Poetry"
 		},
 		//The Goths
@@ -515,6 +542,7 @@
 			"maintenance": 2,
 			"hurryCostModifier": 50,
 			"uniques": ["Removes extra unhappiness from annexed cities", "[+2 Science] <after discovering [Education]>", "Can only be built <in [in all cities] cities>"],
+			"civilopediaText": [{ "text": "In medieval Russia, there were many different forms of government and politics being practiced by regional kingdoms, with Novgorod choosing the Veche. It acted as a small council of representatives from different parts of Novgorod, and would discuss issues and concerns of the nation. this system is what allowed Novgorod to be referred to a republic, however it is debated whether or not the Veche was truly representative, since evidence of certain nobles, called Boyars, having significantly more prominence in the councils. In order for the Veche to be summoned for debates and discussions, a bell had to be rung, after which the Veche will convene. this resulted in the Veche Bell Towers to be symbols of Novgorod government and the Veche, eventually causing their removal when the city was conquered by the monarchy-ruled Muscovy." }],
 			"requiredTech": "Mathematics"
 		},
 		//Vandals
@@ -528,6 +556,7 @@
 			"maintenance": 2,
 			"hurryCostModifier": 25,
 			"requiredTech": "Philosophy",
+			"civilopediaText": [{ "text": "Arianism is a sect of Christianity that the Vandals notably spread across North Africa. The belief began with a dissagreement between the prebester Arian and the Bishiop of Alexandria, where Arian proposed that the the Father created the Son, which then bagan the creation of time. This differs from the traditional doctrine of the time, where the Trinity was believed to always exist together. The religious differences resulted in the convening of the First Council of Nicaea, which denounced the beliefs of Arian. This was not the end of Arianism however, and the faith spread across the Roman empire and beyond, including the Vandals. Rome would eventually reject Aianism, leaving the Germanic tribes to be the final bastions of the faith. Arianism lasted in Vandal and other Germanic peoples beliefs until they were dissipated and destroyed by kingdoms of alternate Christian beliefs, such as the Carolignian and Byzantine empires" }],
 			"uniques": ["Only available <when religion is enabled>", "Destroyed when the city is captured"]
 		},
 		//Ukraine
@@ -537,7 +566,7 @@
 			"replaces": "Market",
 			"gold": 2,
 			"maintenance": 1,
-			"uniques": ["[+1 Gold] from every [Luxury Resource]", "[+1 Gold] from every [Bonus Resource]"],
+			"uniques": ["[+1 Gold] from every [Luxury resource]", "[+1 Gold] from every [Bonus resource]"],
 			"specialistSlots": {"Merchant": 1},
 			"hurryCostModifier": 25,
 			"percentStatBonus": {"gold": 25},
@@ -822,7 +851,7 @@
 						"[+1 Production, +1 Gold] from [Water resource] tiles [in this city]",
 						"Must be next to [Coast]",
 						"[+30]% Production when constructing [Water] units [in this city]",
-						"All newly-trained [{Military}{Water}] units [in all cities] receive the [Quick Study] promotion"
+						"All newly-trained [{Military} {Water}] units [in all cities] receive the [Quick Study] promotion"
 				],
 				"requiredTech": "Astronomy"
 		},
@@ -925,7 +954,7 @@
 				"culture": 1,
 				"isNationalWonder": true,
 				"uniques": ["Militaristic City-States grant units [4] times as fast when you are at war with a common nation",
-				"[-75]% City-State Influence degradation"
+				"[-75]% City-State Influence degradation",
 				"Resting point for Influence with City-States is increased by [30]",
 				"Only available <when espionage is enabled>",
 						"New spies start with [1] level(s)",
@@ -1110,7 +1139,7 @@
 			"uniques": ["[+10]% Production when constructing [All] buildings [in this city]",
 			"[-25]% construction time for [Mine] improvements <in [in this city] cities>",
 			"[+1 Production] from [Iron] tiles [in this city]",
-			"Double quantity of [Iron] produced <in [in this city] cities>"],
+			"[+100]% [Iron] resource production <in [in this city] cities>"],
 			"requiredTech": "Machinery"
 		},
 		//Czechia
@@ -1533,6 +1562,7 @@
 			"specialistSlots": {"Priest": 2},
 			"uniques": ["[+1 Science] per [2] population [in this city]",
 			"[+1 Faith] per [4] population [in this city]",
+			"Unsellable",
 			"Comment [+1 [Preist Specialist] slots in this city]"],
 			"requiredTech": "Writing"
 		},
@@ -1601,7 +1631,7 @@
 				"[+1 Food] from [Bananas] tiles [in this city]",
 				"[+1 Food] from [Wheat] tiles [in this city]",
 				"[+1 Production] from [Pasture] tiles [in this city]",
-				"Double quantity of [Horses] produced <in [in this city] cities>"],
+				"[+100]% [Horses] resource production <in [in this city] cities>"],
 			"requiredTech": "Pottery"
 		},
 		//Jomon
@@ -1645,8 +1675,8 @@
 				"[+1 Production] from [Cattle] tiles [in this city]",
 				"[+1 Production] from [Horses] tiles [in this city]",
 				"[+1 Production] from [Sheep] tiles [in this city]",
-				"[+1 Food] from [{unimproved} {Bonus Resource}] tiles [in this city]",
-				"[+1 Culture] from [{improved} {Bonus Resource}] tiles [in this city]",],
+				"[+1 Food] from [{unimproved} {Bonus resource}] tiles [in this city]",
+				"[+1 Culture] from [{improved} {Bonus resource}] tiles [in this city]",],
 			"requiredTech": "Horseback Riding"
 		},
 		//Greenland
@@ -1662,23 +1692,24 @@
 			"uniques": ["Destroyed when the city is captured", "[+2 Faith, +1 Culture] [in this city] <after founding a Pantheon>",]
 		},
 		//Svalbard
-		{
-			"name": "International Seed Vault",
-			"uniqueTo": "Svalbard",
-			"replaces": "National Treasury",
-			"cost": 125,
-			"gold": 8,
-			"science": 4,
-			"happiness": 2,
-			"culture": 1,
-			"isNationalWonder": true,
-			"uniques": ["[+20]% [Science] [in this city]",
-			"Free [Great Scientist] appears",
-			"[+1 Happiness, +1 Science] [in non-enemy foreign cities]",
-			"Only available <if [Market] is constructed in all [non-[Puppeted]] cities>",
+	{
+		"name": "International Seed Vault",
+		"uniqueTo": "Svalbard",
+        "replaces": "Oxford University",
+		"cost": 125,
+		"science": 7,
+		"happiness": 2,
+		"culture": 1,
+		"isNationalWonder": true,
+		"uniques": ["[+20]% [Science] [in this city]",
+            "Free [Great Scientist] appears",
+            "[+1 Happiness, +1 Science] [in non-enemy foreign cities]",
+			"Only available <if [University] is constructed in all [non-[Puppeted]] cities>",
+			"Free Technology",
 			"Cost increases by [30] per owned city"],
-			"requiredTech": "Guilds"
-		},
+		"requiredTech": "Education"
+	},
+
 		//Aland
 		{
 			"name": "Rapakivi Quarry",

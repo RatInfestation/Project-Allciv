@@ -198,7 +198,7 @@
 	"requiredTech": "Astronomy",
 	"upgradesTo": "Ironclad",
 	"obsoleteTech": "Combustion",
-	"uniques": ["[+1] Sight", "May withdraw before melee <with [80]% chance>", "May heal outside of friendly territory",],
+	"uniques": ["[+1] Sight", "Withdraws before melee combat <with [80]% chance>", "May heal outside of friendly territory",],
 	"promotions": ["[Red Djong] ability"],
 	"hurryCostModifier": 30,
 	"attackSound": "cannon"
@@ -639,7 +639,7 @@
 	"requiredTech": "Astronomy",
 	"upgradesTo": "Ironclad",
 	"obsoleteTech": "Combustion",
-	"uniques": ["[+1] Sight", "May withdraw before melee <with [80]% chance>"],
+	"uniques": ["[+1] Sight", "Withdraws before melee combat <with [80]% chance>"],
 	"hurryCostModifier": 30,
 	"attackSound": "cannon"
 },
@@ -653,7 +653,7 @@
 	"strength": 65,
 	"cost": 270,
 	"requiredTech": "Radar",
-	"uniques": ["Never appears as a Barbarian unit", "May Paradrop up to [5] tiles from inside friendly territory", "[-100]% maintenance costs", "Can move immediately once bought"],
+	"uniques": ["Never appears as a Barbarian unit", "May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>", "[-100]% maintenance costs", "Can move immediately once bought"],
 	"attackSound": "shot"
 },
 {
@@ -1347,7 +1347,7 @@
 	"requiredTech": "Mining",
 	"obsoleteTech": "Civil Service",
 	"upgradesTo": "Pikeman",
-	"uniques": ["[+25]% Strength <when attacking>", "May capture killed [Barbadian] units", "[+50]% Strength <vs [Mounted] units>"],
+	"uniques": ["[+25]% Strength <when attacking>", "May capture killed [Barbarian] units", "[+50]% Strength <vs [Mounted] units>"],
 	"attackSound": "metalhit"
 },
 //Montenegro
@@ -1698,7 +1698,7 @@
 	"strength": 70,
 	"cost": 300,
 	"promotions": ["Drill I"],
-	"uniques": ["[+15]% Strength <in [in cities with a major religion] cities>", "Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>"],
+	"uniques": ["[+15]% Strength <in [in all cities in which the majority religion is a major religion] cities>", "Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>"],
 	"requiredTech": "Plastics",
 	"upgradesTo": "Mechanized Infantry",
 	"obsoleteTech": "Mobile Tactics",
@@ -2263,7 +2263,7 @@
 	"cost": 90,
 	"promotions": ["Medic"],
 	"requiredTech": "Civil Service",
-	"uniques": ["[+50]% Strength <vs [Seige] units>"],
+	"uniques": ["[+50]% Strength <vs [Siege] units>"],
 	"upgradesTo": "Lancer",
 	"obsoleteTech": "Metallurgy",
 	"attackSound": "metalhit"
@@ -2412,7 +2412,7 @@
 	"movement": 4,
 	"cost": 40,
 	"requiredTech": "Sailing",
-	"uniques": ["Cannot enter ocean tiles <before discovering [Astronomy]>", "Can instantly construct a [Work Boats] improvement <[3] times> <for all movement> <after which this unit is consumed>",
+	"uniques": ["Cannot enter ocean tiles <before discovering [Astronomy]>", "Can instantly construct a [Fishing Boats] improvement <[3] times> <for all movement> <after which this unit is consumed>",
 					"Uncapturable", "Automation is a primary action"]
 },
 //Greenland
@@ -2560,7 +2560,7 @@
 	"movement": 2,
 	"strength": 37,
 	"cost": 225,
-	"uniques": ["[This Unit] gains [15] XP <hidden from users>", "Comment [Free Promotion]", "Ignores Terrain Costs <in [Friendly land] tiles>"],
+	"uniques": ["[This Unit] gains [15] XP <hidden from users>", "Comment [Free Promotion]", "Ignores terrain cost <in [Friendly Land] tiles>"],
 	"requiredTech": "Rifling",
 	"obsoleteTech": "Replaceable Parts",
 	"upgradesTo": "Great War Infantry",
@@ -2577,7 +2577,7 @@
 	"cost": 30,
 	"requiredTech": "Sailing",
 	"promotions": ["Water Village Builder"],
-	"uniques": ["Cannot enter ocean tiles", "[-50]% Gold cost of upgrading", "No movement cost to pillage", "Never appears as a Barbarian unit", ""],
+	"uniques": ["Cannot enter ocean tiles", "[-50]% Gold cost of upgrading", "No movement cost to pillage", "Never appears as a Barbarian unit"],
 	"upgradesTo": "Caravel",
 	"obsoleteTech": "Astronomy",
 	"attackSound": "nonmetalhit"
@@ -3145,7 +3145,7 @@
 	"cost": 375,
 	"requiredTech": "Radar",
 	"promotions": ["Scouting I"],
-	"uniques": ["May enter foreign tiles without open borders", "[+15]% Strength <in [Foreign Land] tiles>", "May Paradrop up to [5] tiles from inside friendly territory", "Never appears as a Barbarian unit"],
+	"uniques": ["May enter foreign tiles without open borders", "[+15]% Strength <in [Foreign Land] tiles>", "May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles>", "Never appears as a Barbarian unit"],
 	"attackSound": "shot"
 },
 //Cook Islands

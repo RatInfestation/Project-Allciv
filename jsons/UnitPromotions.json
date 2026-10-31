@@ -85,8 +85,8 @@
 	//Cuba
 	{
 		"name": "Cuban Revolutionary",
-		"uniques": ["May withdraw before melee <with [20]% chance>",
-		"May withdraw before melee <with [65]% chance> <when adjacent to a [Revolucionario] unit>",
+		"uniques": ["Withdraws before melee combat <with [20]% chance>",
+		"Withdraws before melee combat <with [65]% chance> <when adjacent to a [Revolucionario] unit>",
 	 "Invisible to non-adjacent units <in [Forest] tiles>",
 	 "Invisible to non-adjacent units <in [Jungle] tiles>",
 	 "Can build [Rebel Camp] improvements on tiles",
@@ -97,7 +97,7 @@
 	},
 	{
 		"name": "Capoeira",
-		"uniques": ["May withdraw before melee <with [15]% chance>", "Can move after attacking"]
+		"uniques": ["Withdraws before melee combat <with [15]% chance>", "Can move after attacking"]
 	},
 	{
 		"name": "River Walker",
@@ -182,7 +182,7 @@
 	//Belize
 	{
 	"name": "[Garifuna Guerrilla] ability",
-	"uniques": ["May withdraw before melee <with [50]% chance>", "Invisible to non-adjacent units <in [Friendly Land] tiles>"],
+	"uniques": ["Withdraws before melee combat <with [50]% chance>", "Invisible to non-adjacent units <in [Friendly Land] tiles>"],
 	},
 	//The UN
 	{
@@ -201,7 +201,7 @@
 	//Comanche
 	{
 	"name": "Horse Thieves",
-	"uniques": ["May capture killed [Mounted] units <with [100]% chance> <for [Military] units>", "May capture killed [Armoured] units <with [50]% chance> <for [Military] units>"],
+	"uniques": ["May capture killed [Mounted] units <with [100]% chance> <for [Military] units>", "May capture killed [Armored] units <with [50]% chance> <for [Military] units>"],
 	},
 	//Syria
 	{
@@ -211,7 +211,7 @@
 	//The Third German Reich
 	{
 	"name": "Blitzkrieg",
-	"uniques": ["[+1] Movement <for [This Unit] units> <for [5] turns> <upon declaring war with a major Civilization>", "[1] additional attacks per turn <for [This Unit] units> <for [5] turns> <upon declaring war with a major Civilization>",
+	"uniques": ["[+1] Movement <for [This Unit] units> <for [5] turns> <upon declaring war on [Major] Civilizations>", "[1] additional attacks per turn <for [This Unit] units> <for [5] turns> <upon declaring war on [Major] Civilizations>",
 							"[+1] Movement <for [This Unit] units> <for [3] turns> <upon conquering a city>", "[1] additional attacks per turn <for [This Unit] units> <for [3] turns> <upon conquering a city>"],
 	},
 	{
@@ -301,7 +301,7 @@
 	//Xiongnu
 	{
 		"name": "Hero of The Steppes",
-		"uniques": ["May capture killed [Barbadian] units <with [33]% chance> <before the [Renaissance era]>"],
+		"uniques": ["May capture killed [Barbarian] units <with [33]% chance> <before the [Renaissance era]>"],
 	},
 	//Yamnaya
 	{
@@ -370,8 +370,8 @@
 	//Burma
 	{
 		"name": "[Myinsi] ability",
-		"uniques": ["[+10]% Strength <when fighting in [All] tiles> <within [1] tiles of a [city Center]>",
-		"[+10]% Strength <when fighting in [Foreign Land] tiles> <within [1] tiles of a [city Center]>"],
+		"uniques": ["[+10]% Strength <when fighting in [All] tiles> <within [1] tiles of a [City center]>",
+		"[+10]% Strength <when fighting in [Foreign Land] tiles> <within [1] tiles of a [City center]>"],
 	},
 	//Great Viet
 	{
@@ -404,7 +404,7 @@
 	//Romani
 	{
 		"name": "Romani Ability",
-		"uniques": ["[+33]% Strength <when defending> <for [6] turns> <upon declaring war with a major Civilization>"],
+		"uniques": ["[+33]% Strength <when defending> <for [6] turns> <upon declaring war on [Major] Civilizations>"],
 	},
 	//Micronesia
 	{
@@ -438,12 +438,12 @@
 	//China
 	{
 		"name": "PRC Ability",
-		"uniques": ["All healing effects doubled <for [12] turns> <upon declaring war with a major Civilization>"],
+		"uniques": ["All healing effects doubled <for [12] turns> <upon declaring war on [Major] Civilizations>"],
 	},
 	//Zimbabwe
 	{
 		"name": "[Gano Axeman] ability",
-		"uniques": ["Earn [100]% of killed [Land] unit's [Strength] as [Gold]", "[+10]% Strength <vs [Seige] units>"],
+		"uniques": ["Earn [100]% of killed [Land] unit's [Strength] as [Gold]", "[+10]% Strength <vs [Siege] units>"],
 	},
 	//Macedonia
 	{
@@ -489,7 +489,8 @@
 	//Safavids
 	{
 		"name": "[Gholam] ability",
-		"uniques": ["[+25]% Strength <vs [City] units> <when defending>", "Heals [25] damage if it kills a unit", "[+5]% Strength <when adjacent to a [Wounded] unit>"],
+		"uniques": ["Comment [+25% Strength vs City units when defending]", "Heals [25] damage if it kills a unit", "[+5]% Strength <when adjacent to a [Wounded] unit>",
+					"[+25]% Strength <vs [non-[Non-City]] units> <when defending> <hidden from users>",],
 	},
 	//Druzhina promotions
 	{
